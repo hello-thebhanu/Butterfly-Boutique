@@ -1,0 +1,7 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <rect width="800" height="800" fill="#FAF7F2"/>
+  <circle cx="400" cy="400" r="280" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 8" fill="none"/>
+  <circle cx="400" cy="370" r="60" fill="#681B2B" opacity="0.9"/>
+  <text x="400" y="470" fill="#231F20" font-family="Georgia, serif" font-size="20" font-weight="bold" text-anchor="middle">BUTTERFLY BOUTIQUE</text>
+  <text x="400" y="500" fill="#6C625B" font-family="sans-serif" font-size="14" text-anchor="middle">Handmade in Andhra Pradesh</text>
+</svg>

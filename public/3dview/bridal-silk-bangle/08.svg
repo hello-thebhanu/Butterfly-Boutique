@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+    <rect width="800" height="800" fill="#FAF7F2"/>
+    <circle cx="400" cy="400" r="320" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 8" fill="none" opacity="0.4"/>
+    <ellipse cx="400" cy="620" rx="240" ry="28" fill="#231F20" opacity="0.08"/>
+    
+    <!-- Rotated 3D Angle Frame (315°) -->
+    <g transform="translate(400, 400) rotate(315)">
+      <ellipse cx="0" cy="0" rx="180" ry="120" fill="none" stroke="#AD1457" stroke-width="50"/>
+      <ellipse cx="0" cy="0" rx="200" ry="136" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="6 4"/>
+      <ellipse cx="0" cy="0" rx="160" ry="104" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="6 4"/>
+      
+      <!-- Rotating Kundan Stone Cluster -->
+      <g transform="translate(0, -120)">
+        <circle cx="0" cy="0" r="14" fill="#D4AF37"/>
+        <circle cx="0" cy="0" r="8" fill="#FFFDF9"/>
+        <circle cx="-16" cy="0" r="6" fill="#FFFDF9"/>
+        <circle cx="16" cy="0" r="6" fill="#FFFDF9"/>
+      </g>
+      <g transform="translate(0, 120)">
+        <circle cx="0" cy="0" r="14" fill="#D4AF37"/>
+        <circle cx="0" cy="0" r="8" fill="#FFFDF9"/>
+      </g>
+    </g>
+    
+    <!-- Angle Watermark -->
+    <g transform="translate(400, 720)">
+      <rect x="-60" y="-14" width="120" height="28" rx="14" fill="#681B2B" opacity="0.9"/>
+      <text x="0" y="5" fill="#FAF7F2" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">315° (Angle 8/8)</text>
+    </g>
+  </svg>

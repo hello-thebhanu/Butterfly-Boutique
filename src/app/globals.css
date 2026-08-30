@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: 'Playfair Display', Georgia, serif;
+    --font-jakarta: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #231F20;
+    font-family: var(--font-jakarta);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-playfair);
+  }
+}
+
+/* ---------------------------------------------------- */
+/* 4-TIER LUXURY GLASSMORPHISM DESIGN SYSTEM */
+/* ---------------------------------------------------- */
+
+/* LEVEL 1: Ambient Glass (Subtle Backdrops & Section Panels) */
+.glass-ambient {
+  background: rgba(255, 253, 249, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-ambient-dark {
+  background: rgba(26, 4, 9, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* LEVEL 2: Interactive Glass (Buttons, Controls, Nav Pills, Inputs) */
+.glass-interactive {
+  background: rgba(255, 253, 249, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(234, 226, 216, 0.9);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-interactive:hover {
+  background: rgba(255, 253, 249, 0.98);
+  border-color: rgba(212, 175, 55, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px -4px rgba(104, 27, 43, 0.12), 0 0 12px rgba(212, 175, 55, 0.15);
+}
+
+.glass-interactive:active {
+  transform: translateY(0);
+}
+
+.glass-interactive-dark {
+  background: rgba(82, 12, 31, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #FAF7F2;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-interactive-dark:hover {
+  background: rgba(104, 27, 43, 0.7);
+  border-color: rgba(212, 175, 55, 0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.4), 0 0 16px rgba(212, 175, 55, 0.25);
+}
+
+.glass-interactive-dark:active {
+  transform: translateY(0);
+}
+
+/* LEVEL 3: Feature Glass (Luxury Product Cards, 360 Stages, Feature Panels) */
+.glass-feature {
+  background: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 10px 30px -10px rgba(104, 27, 43, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-feature:hover {
+  border-color: rgba(212, 175, 55, 0.45);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(104, 27, 43, 0.16), 0 0 20px rgba(212, 175, 55, 0.18);
+}
+
+.glass-feature-dark {
+  background: rgba(42, 6, 15, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 14px 40px -10px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+/* LEVEL 4: Focus Glass (Modals, Overlays, Checkout Summaries & Drawers) */
+.glass-focus {
+  background: rgba(255, 253, 249, 0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 24px 60px -12px rgba(35, 31, 32, 0.25), 0 0 30px rgba(212, 175, 55, 0.15);
+}
+
+.glass-focus-dark {
+  background: rgba(26, 4, 9, 0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 28px 70px -15px rgba(0, 0, 0, 0.75), 0 0 35px rgba(212, 175, 55, 0.2);
+}
+
+/* ---------------------------------------------------- */
+/* ATMOSPHERIC GLOW & SPECULAR HIGHLIGHTS */
+/* ---------------------------------------------------- */
+
+.glow-gold {
+  filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.28));
+}
+
+.glow-gold-strong {
+  filter: drop-shadow(0 0 32px rgba(212, 175, 55, 0.45));
+}
+
+.glow-burgundy {
+  filter: drop-shadow(0 0 24px rgba(104, 27, 43, 0.35));
+}
+
+/* Specular Gold Text Shimmer */
+.text-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #FFFDF9 0%,
+    #FFFDF9 30%,
+    #E5C368 50%,
+    #FFFDF9 70%,
+    #FFFDF9 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: goldShimmer 6s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes brandGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 16px rgba(212, 175, 55, 0.2)) drop-shadow(0 2px 8px rgba(0,0,0,0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 32px rgba(212, 175, 55, 0.4)) drop-shadow(0 4px 14px rgba(0,0,0,0.45));
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(0.8deg);
+  }
+}
+
+.animate-brand-glow {
+  animation: brandGlow 4s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+/* ---------------------------------------------------- */
+/* ACCESSIBILITY & PREFERS-REDUCED-MOTION */
+/* ---------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .text-gold-shimmer {
+    animation: none !important;
+    color: #E5C368 !important;
+  }
+
+  .animate-brand-glow,
+  .animate-float-gentle {
+    animation: none !important;
+  }
+
+  .glass-interactive:hover,
+  .glass-interactive-dark:hover,
+  .glass-feature:hover {
+    transform: none !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #EAE2D8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Selection style */
+::selection {
+  background-color: #681B2B;
+  color: #FFFDF9;
+}

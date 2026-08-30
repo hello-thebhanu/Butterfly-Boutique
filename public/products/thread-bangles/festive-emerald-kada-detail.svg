@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgE" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EBF4EE"/>
+    </radialGradient>
+    <linearGradient id="emeraldSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D3E"/>
+      <stop offset="50%" stop-color="#0F2D24"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7618"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgE)"/>
+  <ellipse cx="400" cy="630" rx="250" ry="30" fill="#0F2D24" opacity="0.08"/>
+
+  <!-- Kada 1 (Left) -->
+  <g transform="translate(320, 390) rotate(-10)">
+    <ellipse cx="0" cy="0" rx="165" ry="120" fill="none" stroke="url(#emeraldSilk)" stroke-width="60"/>
+    <ellipse cx="0" cy="0" rx="190" ry="138" fill="none" stroke="url(#goldTrim)" stroke-width="4"/>
+    <ellipse cx="0" cy="0" rx="140" ry="102" fill="none" stroke="url(#goldTrim)" stroke-width="4"/>
+    <!-- Gold beaded border -->
+    <ellipse cx="0" cy="0" rx="165" ry="120" fill="none" stroke="#FAF7F2" stroke-width="4" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- Kada 2 (Right) -->
+  <g transform="translate(460, 420) rotate(14)">
+    <ellipse cx="0" cy="0" rx="170" ry="125" fill="none" stroke="url(#emeraldSilk)" stroke-width="64"/>
+    <ellipse cx="0" cy="0" rx="196" ry="144" fill="none" stroke="url(#goldTrim)" stroke-width="4.5"/>
+    <ellipse cx="0" cy="0" rx="144" ry="106" fill="none" stroke="url(#goldTrim)" stroke-width="4.5"/>
+    <ellipse cx="0" cy="0" rx="170" ry="125" fill="none" stroke="#FAF7F2" stroke-width="4.5" stroke-dasharray="4 8"/>
+  </g>
+
+  <g transform="translate(100, 100)">
+    <rect x="0" y="0" width="170" height="32" rx="16" fill="#1B4D3E" opacity="0.95"/>
+    <text x="85" y="20" fill="#FAF7F2" font-family="Georgia, serif" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="1.5">EMERALD KADA</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+    <rect width="800" height="800" fill="#FAF7F2"/>
+    <ellipse cx="400" cy="700" rx="200" ry="24" fill="#231F20" opacity="0.08"/>
+    
+    <g transform="translate(400, 420) rotate(18)">
+      <!-- Straps -->
+      <path d="M -100 -60 C -120 -240, 120 -240, 100 -60" fill="none" stroke="#EDE4D6" stroke-width="28" stroke-linecap="round"/>
+      
+      <!-- Tote Body -->
+      <rect x="-160" y="-80" width="320" height="300" rx="30" fill="#EDE4D6" stroke="#D4AF37" stroke-width="2"/>
+      
+      <!-- Center Sunflower with 3D perspective -->
+      <circle cx="40" cy="70" r="90" fill="#E8DCCB" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="40" cy="70" r="36" fill="#78350F" stroke="#D4AF37" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(400, 720)">
+      <rect x="-60" y="-14" width="120" height="28" rx="14" fill="#D97706" opacity="0.9"/>
+      <text x="0" y="5" fill="#FAF7F2" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">90° (Angle 3/8)</text>
+    </g>
+  </svg>

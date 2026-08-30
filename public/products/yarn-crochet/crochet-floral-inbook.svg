@@ -1,0 +1,34 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgBook" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F2EBE1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgBook)"/>
+
+  <!-- Open Book Silhouette -->
+  <path d="M 180 560 C 280 520, 380 540, 400 560 C 420 540, 520 520, 620 560 L 620 380 C 520 340, 420 360, 400 380 C 380 360, 280 340, 180 380 Z" fill="#FAF7F2" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- Dangling Crochet Vine -->
+  <path d="M 400 240 Q 380 380, 400 480 Q 420 580, 400 680" fill="none" stroke="#2D6A4F" stroke-width="8" stroke-linecap="round"/>
+  <!-- Leaf Details -->
+  <ellipse cx="380" cy="380" rx="16" ry="8" fill="#2D6A4F" transform="rotate(-30, 380, 380)"/>
+  <ellipse cx="420" cy="480" rx="16" ry="8" fill="#2D6A4F" transform="rotate(30, 420, 480)"/>
+  <ellipse cx="380" cy="580" rx="16" ry="8" fill="#2D6A4F" transform="rotate(-30, 380, 580)"/>
+
+  <!-- Handcrafted Blossom Flower on Top -->
+  <g transform="translate(400, 220)">
+    <circle cx="0" cy="-32" r="26" fill="#F472B6" transform="rotate(0)" stroke="#BE185D" stroke-width="1.5"/>
+<circle cx="0" cy="-32" r="26" fill="#F472B6" transform="rotate(72)" stroke="#BE185D" stroke-width="1.5"/>
+<circle cx="0" cy="-32" r="26" fill="#F472B6" transform="rotate(144)" stroke="#BE185D" stroke-width="1.5"/>
+<circle cx="0" cy="-32" r="26" fill="#F472B6" transform="rotate(216)" stroke="#BE185D" stroke-width="1.5"/>
+<circle cx="0" cy="-32" r="26" fill="#F472B6" transform="rotate(288)" stroke="#BE185D" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="20" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(100, 100)">
+    <rect x="0" y="0" width="180" height="32" rx="16" fill="#BE185D" opacity="0.95"/>
+    <text x="90" y="20" fill="#FAF7F2" font-family="Georgia, serif" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="1.5">FLORAL BOOKMARK</text>
+  </g>
+</svg>
